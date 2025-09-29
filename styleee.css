@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.box {
+  border: 4px solid black;
+  width: 200px;
+  margin: 20px;
+  display: inline-block;
+}
+
+.box img {
+  width: 100%;
+  height: 150px;
+}
+
+/* Different background colors */
+.puri {
+  background-color: lightgreen;
+}
+.sahib {
+  background-color: pink;
+}
+.kedarnath {
+  background-color: lightblue;
+}
